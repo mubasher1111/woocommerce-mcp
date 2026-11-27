@@ -1,5 +1,5 @@
 {
-  "name": "woocommerce-mcp",
+  "name": "woocommerce-ai-mcp",
   "version": "1.0.0",
   "description": "MCP server that connects Claude and other AI assistants to your WooCommerce store: exact sales reports, orders, products, low stock and customers. Read-only by default; order and stock changes only when you enable them.",
   "type": "module",
@@ -8,7 +8,7 @@
     ".": "./src/server.js"
   },
   "bin": {
-    "woocommerce-mcp": "bin/woocommerce-mcp.js"
+    "woocommerce-ai-mcp": "bin/woocommerce-mcp.js"
   },
   "files": [
     "bin",

@@ -11,7 +11,7 @@ Read-only by default.
 Every number comes from your store's real orders, calculated by code, not guessed by the AI.
 
 [![Tests](https://github.com/mubasher1111/woocommerce-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/mubasher1111/woocommerce-mcp/actions/workflows/test.yml)
-[![npm](https://img.shields.io/npm/v/woocommerce-mcp)](https://www.npmjs.com/package/woocommerce-mcp)
+[![npm](https://img.shields.io/npm/v/woocommerce-ai-mcp)](https://www.npmjs.com/package/woocommerce-ai-mcp)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![MCP](https://img.shields.io/badge/MCP-server-8A2BE2)
 
@@ -56,7 +56,7 @@ You need [Node.js](https://nodejs.org) 20 or newer.
   "mcpServers": {
     "woocommerce": {
       "command": "npx",
-      "args": ["-y", "woocommerce-mcp"],
+      "args": ["-y", "woocommerce-ai-mcp"],
       "env": {
         "WOOCOMMERCE_URL": "https://yourstore.com",
         "WOOCOMMERCE_KEY": "ck_xxxxxxxxxxxxxxxx",
@@ -75,7 +75,7 @@ Restart Claude Desktop and ask: *"Give me an overview of my store."*
 claude mcp add woocommerce \
   -e WOOCOMMERCE_URL=https://yourstore.com \
   -e WOOCOMMERCE_KEY=ck_xxx -e WOOCOMMERCE_SECRET=cs_xxx \
-  -- npx -y woocommerce-mcp
+  -- npx -y woocommerce-ai-mcp
 ```
 
 **Cursor / VS Code**: the same `command`, `args` and `env` in `.cursor/mcp.json` or `.vscode/mcp.json`.
