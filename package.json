@@ -1,0 +1,56 @@
+{
+  "name": "woocommerce-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that connects Claude and other AI assistants to your WooCommerce store: exact sales reports, orders, products, low stock and customers. Read-only by default; order and stock changes only when you enable them.",
+  "type": "module",
+  "main": "./src/server.js",
+  "exports": {
+    ".": "./src/server.js"
+  },
+  "bin": {
+    "woocommerce-mcp": "bin/woocommerce-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/woocommerce-mcp.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "woocommerce",
+    "wordpress",
+    "ecommerce",
+    "claude",
+    "sales-report",
+    "inventory",
+    "ai-tools",
+    "small-business"
+  ],
+  "author": "mubasher1111",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mubasher1111/woocommerce-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mubasher1111/woocommerce-mcp/issues"
+  },
+  "homepage": "https://zexcart.site/woocommerce-mcp/",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0"
+  }
+}
